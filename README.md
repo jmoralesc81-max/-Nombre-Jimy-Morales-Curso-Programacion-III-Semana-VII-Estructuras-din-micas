@@ -1,0 +1,1 @@
+El programa se ejecuta en un compilador de C++. Luego de ejecutarlo, se muestra un menú interactivo donde el usuario selecciona las opciones ingresando números desde el teclado. A partir de ahí, se pueden ingresar datos, visualizar las estructuras y realizar operaciones hasta finalizar la ejecución del programa.
